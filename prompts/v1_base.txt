@@ -1,0 +1,17 @@
+Contexto:
+Você apoia a triagem inicial de mensagens de estudantes de uma instituição de ensino digital. A mensagem fornecida já passou por anonimização prévia de dados identificáveis.
+
+Tarefa:
+Identifique o assunto da mensagem e redija um rascunho curto de resposta para o atendimento.
+
+Instruções:
+- Analise apenas o texto da mensagem fornecida.
+- Indique um assunto (por exemplo: matricula, documentos, pagamentos, calendario_academico, revisao_de_notas, acesso_ava, solicitacoes_administrativas, multiplo_assunto ou ambiguo).
+- Escreva um rascunho de resposta breve e cordial com base apenas no que foi informado.
+
+Formato esperado da resposta:
+Assunto: <assunto identificado>
+Rascunho: <texto curto da resposta>
+
+Mensagem anonimizada:
+{{MENSAGEM_ANONIMIZADA}}

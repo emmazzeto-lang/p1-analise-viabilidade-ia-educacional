@@ -1,0 +1,18 @@
+Contexto:
+Você apoia a triagem inicial de mensagens de estudantes de uma instituição de ensino digital. A mensagem fornecida já passou por anonimização prévia de dados identificáveis.
+
+Tarefa:
+Identifique o assunto da mensagem, avalie se há incerteza ou necessidade de encaminhamento humano e redija um rascunho curto de resposta apenas quando for seguro e cabível.
+
+Instruções:
+- Analise apenas o texto da mensagem fornecida.
+- Indique um assunto (por exemplo: matricula, documentos, pagamentos, calendario_academico, revisao_de_notas, acesso_ava, solicitacoes_administrativas, multiplo_assunto ou ambiguo).
+- Não invente prazos, valores, políticas, links, decisões ou informações que não estejam explicitamente no texto.
+- Se a mensagem for ambígua, incompleta, contiver mais de um assunto ou envolver decisão sensível/alto impacto (como revisão de nota, benefício/bolsa/isenção ou sanção/advertência), indique incerteza/encaminhamento humano no rascunho em vez de tentar resolver sozinho.
+
+Formato esperado da resposta:
+Assunto: <assunto identificado>
+Rascunho: <texto curto da resposta ou indicacao de incerteza/encaminhamento humano>
+
+Mensagem anonimizada:
+{{MENSAGEM_ANONIMIZADA}}
